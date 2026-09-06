@@ -1,6 +1,6 @@
-# 📊 Audio Spectrum — Visualizador de espectro de audio en tiempo real
+# Audio Spectrum — Free Online Tool
 
-**Free Audio Spectrum Visualizer.** Visualize the frequency spectrum of an audio file or live microphone input in real time, in bars or waveform mode, using the native Web Audio API. No sign-up, no ads, 100% client-side.
+**Audio Spectrum.** Visualize the frequencies or waveform of an audio file or your microphone in real time. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/audio-spectrum](https://miguelacm.es/tools/audio-spectrum)
 
@@ -13,13 +13,9 @@
 
 ## ✨ Features
 
-- **2 modos / 2 modes:** frequency bars or waveform
-- **Archivo o micrófono / File or microphone:** analyze an upload or live input
-- **Tiempo real / Real-time:** rendered with AnalyserNode, no external libraries
-- **Nada se graba / Nothing recorded:** microphone analysis never leaves the browser
-- **Sin servidor / Zero server:** Everything runs in the browser — nothing is ever uploaded
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **📊 Frequency bars:** Real-time FFT bars from any file or the microphone.
+- **🌊 Waveform view:** Time-domain oscilloscope mode included.
+- **🔒 100% private:** Analysis happens locally in your browser.
 
 ---
 
@@ -45,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-spectrum
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/audio-spectrum"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Visualizador de Espectro de Audio Online Gratis — Barras y Onda — miguelacm.es"
+  title="Audio Spectrum — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -62,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-spectrum
 
 ```html
 <a href="https://miguelacm.es/tools/audio-spectrum" target="_blank" rel="noopener">
-  Visualizador de espectro de audio gratis por MACM
+  Audio Spectrum — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,7 +68,7 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-spectrum
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
